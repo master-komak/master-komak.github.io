@@ -389,14 +389,10 @@ footer a:hover{color:var(--amber)}
   .hero-inner{grid-template-columns:1fr;grid-template-areas:"copy" "photo" "actions";padding:98px 0 54px}
   .hero h1{font-size:clamp(37px,10.6vw,52px);margin-top:18px}
   .hero .lead{font-size:16px}
-  .hero-photo{margin:20px 0 30px}
-  .hero-photo .main{aspect-ratio:4/3.05;border-radius:26px}
-  .hero-photo .inset{width:45%;bottom:-24px;inset-inline-end:-4px;border-radius:16px}
-  .hero-logo{bottom:14px;inset-inline-start:14px;padding:8px 13px 8px 9px}
-  .hero-logo img{width:40px;height:40px}
-  .hero-logo b{font-size:14px}
-  .hero-logo>span>span{display:none}
-  .hero-chip{top:14px;inset-inline-start:14px}
+  .hero-photo{margin:20px 0 22px}
+  .hero-photo .main{aspect-ratio:4/3.55;object-position:center 30%;border-radius:26px}
+  /* nothing floats over the photo on phones: the shock labels stay fully visible */
+  .hero-photo .inset,.hero-chip,.hero-logo{display:none}
   .hero-cta{margin-top:6px}
   .hero .hero-cta{flex-wrap:nowrap;gap:10px}
   .hero .hero-cta .btn{flex:1 1 0;padding:13px 8px;font-size:14.5px;line-height:1.55;gap:8px;white-space:nowrap}
